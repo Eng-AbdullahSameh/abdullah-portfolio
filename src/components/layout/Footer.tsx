@@ -54,7 +54,7 @@ export default function Footer() {
             {/* Social Links */}
             <div className="mt-6 flex items-center gap-3">
               <a
-                href="https://github.com/AbdullahSameh10"
+                href="https://github.com/Eng-AbdullahSameh"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={footerT("social.github")}

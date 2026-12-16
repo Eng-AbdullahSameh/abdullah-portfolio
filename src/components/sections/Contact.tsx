@@ -113,7 +113,7 @@ export default function Contact() {
               </a>
 
               <a
-                href="https://github.com/AbdullahSameh10"
+                href="https://github.com/Eng-AbdullahSameh"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex items-center gap-3 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-700 transition-colors hover:border-sky-500/30 hover:text-sky-500 dark:border-slate-800 dark:bg-slate-950/50 dark:text-slate-300 dark:hover:border-sky-400/30 dark:hover:text-sky-400"

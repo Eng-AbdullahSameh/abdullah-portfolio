@@ -1,5 +1,5 @@
 import { ArrowUp, Mail } from "lucide-react";
-import { FaGithub } from "react-icons/fa";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { m as motion, useReducedMotion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 
@@ -61,6 +61,16 @@ export default function Footer() {
                 className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 text-slate-600 transition-all hover:-translate-y-1 hover:border-sky-500/40 hover:text-sky-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400 dark:hover:border-sky-400/40 dark:hover:text-sky-400"
               >
                 <FaGithub size={19} aria-hidden="true" />
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/Eng-AbdullahSameh"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={footerT("social.linkedin")}
+                className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 text-slate-600 transition-all hover:-translate-y-1 hover:border-sky-500/40 hover:text-sky-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400 dark:hover:border-sky-400/40 dark:hover:text-sky-400"
+              >
+                <FaLinkedin size={19} aria-hidden="true" />
               </a>
 
               <a

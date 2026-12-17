@@ -34,5 +34,8 @@
     "sending": "Envoi en cours...",
     "success": "Votre message a été envoyé avec succès !",
     "error": "Une erreur est survenue. Veuillez réessayer."
+  },
+  "linkedin": {
+    "label": "LinkedIn"
   }
 }

@@ -45,7 +45,9 @@ export default defineConfig({
   build: {
     sourcemap: true,
   },
-  base: "/abdullah-portfolio/",
+  // Base path comes from the environment: GitHub Pages serves the site from
+  // /abdullah-portfolio/, while Vercel (and local dev/preview) serve from the root.
+  base: process.env.VITE_BASE_PATH || "/",
   resolve: {
     alias: {
       "@Assets": path.resolve(__dirname, "./src/assets"),

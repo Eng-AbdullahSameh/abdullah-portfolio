@@ -35,6 +35,8 @@ jobs:
 
       - name: Build project
         run: pnpm build
+        env:
+          VITE_BASE_PATH: /abdullah-portfolio/
 
       - name: Upload production build
         uses: actions/upload-pages-artifact@v3
